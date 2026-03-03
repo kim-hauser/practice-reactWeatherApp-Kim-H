@@ -1,0 +1,131 @@
+/* ===== Reset & Base ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+  background: linear-gradient(180deg, #0f172a 0%, #111827 100%);
+  color: #e5e7eb;
+}
+
+/* ===== Layout Container ===== */
+.app {
+  max-width: 720px;
+  margin: 48px auto;
+  padding: 20px;
+}
+
+/* ===== Headings ===== */
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #22c55e; /* green accent */
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+h3 {
+  margin-top: 0;
+  color: #22c55e;
+}
+
+/* ===== Card Style ===== */
+.card {
+  background: rgba(17, 24, 39, 0.9);
+  border: 1px solid rgba(34, 197, 94, 0.2);
+  border-radius: 16px;
+  padding: 18px;
+  margin-top: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(6px);
+}
+
+/* ===== Buttons ===== */
+button {
+  font-family: inherit;
+  border: none;
+  border-radius: 12px;
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Primary button */
+button {
+  background: #22c55e;
+  color: #052e16;
+  font-weight: 500;
+}
+
+button:hover {
+  background: #16a34a;
+  transform: translateY(-1px);
+}
+
+/* Secondary (like Back button) */
+button.secondary {
+  background: transparent;
+  color: #cbd5f5;
+  border: 1px solid #374151;
+}
+
+button.secondary:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* ===== City List Buttons ===== */
+.city-list {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.city-btn {
+  background: #1f2937;
+  color: #e5e7eb;
+  border: 1px solid transparent;
+}
+
+.city-btn:hover {
+  border-color: #22c55e;
+}
+
+.city-btn.active {
+  background: #22c55e;
+  color: #052e16;
+  font-weight: 600;
+}
+
+/* ===== Forecast Text ===== */
+.summary {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+/* ===== Details Section ===== */
+.details {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #374151;
+  animation: fadeIn 0.25s ease-in;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
